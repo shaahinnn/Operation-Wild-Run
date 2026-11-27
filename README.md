@@ -1,6 +1,30 @@
 # Operation - Wild Run
 
-A Unity game project built with C# and Blender-authored environment models.
+A 3D Unity lane-based runner across jungle, outpost, and cave environments. Built with C# gameplay systems and Blender-authored environment models.
+
+## Gameplay systems
+
+- Three-lane movement with jumping and sliding
+- Procedural chunk spawning and obstacle patterns
+- Distance-based speed and obstacle difficulty
+- Menu, distance HUD, game-over, and audio systems
+
+## Screenshots
+
+### Title screen
+![Operation - Wild Run title screen with Deploy menu and best distance](Screenshots/title-screen.png)
+
+### Jungle run — 65 m
+![Runner approaching obstacles on a jungle road at 65 metres](Screenshots/gameplay-jungle-65m.png)
+
+### Outpost run — 368 m
+![Runner approaching barricades on an outpost route at 368 metres](Screenshots/gameplay-outpost-368m.png)
+
+### Jungle run — 590 m
+![Runner crossing an open jungle route at 590 metres](Screenshots/gameplay-jungle-590m.png)
+
+### Cave route — 352 m
+![Runner approaching rocks at the cave entrance at 352 metres](Screenshots/gameplay-cave-352m.png)
 
 ## Open the project
 
