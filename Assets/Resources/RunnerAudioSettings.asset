@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c87e8bfb1b99d94aa5aa42fc2b4a664, type: 3}
+  m_Name: RunnerAudioSettings
+  m_EditorClassIdentifier: Assembly-CSharp::RunnerAudioSettings
+  sfxGroup: {fileID: 1404664143595200549, guid: c88ba3061a1f0c545b2b71fac3bf70a8, type: 2}
+  ambienceGroup: {fileID: 6941172487215204858, guid: c88ba3061a1f0c545b2b71fac3bf70a8, type: 2}
+  footsteps:
+  - {fileID: 8300000, guid: e993ed337aacfac42870381a789554e3, type: 3}
+  - {fileID: 8300000, guid: d723cb48c7b3b464e9b8a0ad9a68e577, type: 3}
+  - {fileID: 8300000, guid: c42585e0e0a1ba540bdcca57a794ae86, type: 3}
+  - {fileID: 8300000, guid: 104fb164678111e4db836588d1a56258, type: 3}
+  - {fileID: 8300000, guid: 28159a5b855108942b2f15e700da5fcc, type: 3}
+  - {fileID: 8300000, guid: fc14b392e99c433449be723d3365623c, type: 3}
+  takeoff: {fileID: 8300000, guid: c7b880f709030fa4bbc3264cdb27ee3e, type: 3}
+  landing: {fileID: 8300000, guid: b5b04fa3954a3a347afaf0d89f1ab626, type: 3}
+  slideStart: {fileID: 8300000, guid: e234cdcf5432da343a0effddc97115f6, type: 3}
+  slideScrapeLoop: {fileID: 8300000, guid: efa2e6f05f43f1b4aba1d90e75f51c35, type: 3}
+  impact: {fileID: 8300000, guid: 13a2cafd5172b7947a5042a47bf44615, type: 3}
+  missionFailed: {fileID: 8300000, guid: cfa82f329c780464cb6f2c78eec64263, type: 3}
+  restart: {fileID: 8300000, guid: 4616dba6803bc7842b7cf7b0a2196d37, type: 3}
+  jungle: {fileID: 8300000, guid: 10db062de70324b4390f082ba67bb116, type: 3}
+  outpost: {fileID: 8300000, guid: fd9d7919666b74149817f3803a6f76f2, type: 3}
+  convoy: {fileID: 8300000, guid: 35c06c0bb44ac434992e4d556ef68282, type: 3}
+  cave: {fileID: 8300000, guid: e1d7e6a602f0e5b4c8588724d46e6615, type: 3}
