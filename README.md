@@ -2,6 +2,8 @@
 
 A 3D Unity lane-based runner across jungle, outpost, and cave environments. Built with C# gameplay systems and Blender-authored environment models.
 
+**[Watch gameplay demo](https://github.com/shaahinnn/Operation-Wild-Run/releases/download/demo-v1.0/Operation.-.Wild.Run.mp4)**
+
 ## Gameplay systems
 
 - Three-lane movement with jumping and sliding
