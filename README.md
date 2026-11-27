@@ -2,7 +2,7 @@
 
 A 3D Unity lane-based runner across jungle, outpost, and cave environments. Built with C# gameplay systems and Blender-authored environment models.
 
-**[Watch gameplay demo](https://github.com/shaahinnn/Operation-Wild-Run/releases/download/demo-v1.0/Operation.-.Wild.Run.mp4)**
+**[▶ Watch the gameplay demo](https://github.com/shaahinnn/Operation-Wild-Run/releases/download/demo-v1.0/Operation.-.Wild.Run.mp4)**
 
 ## Gameplay systems
 
@@ -10,6 +10,13 @@ A 3D Unity lane-based runner across jungle, outpost, and cave environments. Buil
 - Procedural chunk spawning and obstacle patterns
 - Distance-based speed and obstacle difficulty
 - Menu, distance HUD, game-over, and audio systems
+
+## Technical breakdown
+
+- **Player controller:** `PlayerControl` tracks the selected lane and handles lane changes, jumping, sliding, collider height, and animation/audio feedback.
+- **Chunk generation:** `LevelGenerator` advances track chunks; `Chunk` creates obstacle encounters and carries safe-lane choices between rows.
+- **Difficulty and distance:** `DistanceManager` reports run distance to the generator. Hazard probabilities and movement speed increase with distance, while the best distance is saved with `PlayerPrefs`.
+- **Design challenge:** Keep each obstacle sequence readable as the run gets harder. The route logic carries forward reachable lanes and uses distance-based hazard chances instead of choosing every row independently.
 
 ## Screenshots
 
